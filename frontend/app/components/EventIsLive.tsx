@@ -18,5 +18,3 @@ const fetchData = async() => {
   return data![0].is_event_live;
 }
 
-// create the signup and sign in routes and components
-// don't know if it should be OTP or password based prob OTP 

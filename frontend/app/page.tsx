@@ -1,3 +1,4 @@
+
 import EventIsLive from "./components/EventIsLive";
 
 export default async function Home() {
